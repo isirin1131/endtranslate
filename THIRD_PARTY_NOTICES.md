@@ -1,6 +1,6 @@
 # 第三方组件
 
-EndTranslate 的应用源码采用 MIT 许可证。下列组件随应用本地提供，各自保留原许可证：
+EndTranslate 的应用源码采用 MIT + NO CLAUDE License (MITNC-1.0) 许可证。下列组件随应用本地提供，各自保留原许可证：
 
 | 组件 | 版本 | 许可证 |
 | --- | --- | --- |

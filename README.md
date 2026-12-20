@@ -110,4 +110,4 @@ zsh scripts/test.sh
 
 ## 许可证
 
-应用源码使用 [MIT License](LICENSE)。内置第三方组件及其许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+应用源码使用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。内置第三方组件及其许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
